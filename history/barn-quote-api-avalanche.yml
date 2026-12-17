@@ -1,7 +1,7 @@
 url: https://barn.api.cow.fi/avalanche/api/v1/quote
-status: up
-code: 200
-responseTime: 583
-lastUpdated: 2026-12-16T23:06:00.897Z
+status: down
+code: 404
+responseTime: 578
+lastUpdated: 2026-12-17T14:54:41.843Z
 startTime: 2026-05-29T13:12:15.477Z
 generator: Upptime <https://github.com/upptime/upptime>
