@@ -1,7 +1,7 @@
 url: https://barn.api.cow.fi/arbitrum_one/api/v1/quote
-status: down
-code: 502
-responseTime: 493
-lastUpdated: 2026-12-17T14:54:06.432Z
+status: up
+code: 200
+responseTime: 3669
+lastUpdated: 2026-12-17T15:01:58.081Z
 startTime: 2026-05-29T13:12:13.876Z
 generator: Upptime <https://github.com/upptime/upptime>
