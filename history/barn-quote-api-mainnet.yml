@@ -1,7 +1,7 @@
 url: https://barn.api.cow.fi/mainnet/api/v1/quote
-status: down
-code: 404
-responseTime: 451
-lastUpdated: 2026-12-18T11:52:30.066Z
+status: up
+code: 200
+responseTime: 626
+lastUpdated: 2026-12-18T11:59:58.915Z
 startTime: 2026-05-29T13:12:11.779Z
 generator: Upptime <https://github.com/upptime/upptime>
