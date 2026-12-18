@@ -1,7 +1,7 @@
 url: https://barn.api.cow.fi/ink/api/v1/quote
-status: up
-code: 200
-responseTime: 869
-lastUpdated: 2026-12-18T09:48:33.254Z
+status: down
+code: 404
+responseTime: 1295
+lastUpdated: 2026-12-18T10:54:57.399Z
 startTime: 2026-05-29T13:12:32.197Z
 generator: Upptime <https://github.com/upptime/upptime>
