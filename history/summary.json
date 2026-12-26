@@ -110,7 +110,7 @@
     "url": "https://debug.cow.fi/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/debug.cow.fi.ico",
     "slug": "debug-tool-api-health",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -173,7 +173,7 @@
     "time": 3841,
     "timeDay": 4155,
     "timeWeek": 4051,
-    "timeMonth": 4367,
+    "timeMonth": 4444,
     "timeYear": 3841,
     "dailyMinutesDown": {}
   },
